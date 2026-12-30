@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Headlap | Roofers in Manchester: slate, tile, lead and lofts</title>
+<meta name="description" content="Slate and tile roofs, flat roofs, leadwork, chimneys and loft conversions across Greater Manchester. Concept website for a fictional roofing company.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#c4cdd3">
+<meta property="og:url" content="https://zomplyda-lab.github.io/headlap/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Headlap: we put roofs on Greater Manchester">
+<meta property="og:description" content="Scroll and a slate roof builds itself in 3D, in the right order. Concept website for a fictional roofing company.">
+<meta property="og:image" content="https://zomplyda-lab.github.io/headlap/img/social.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="img/touch-icon.png">
+<link rel="preload" href="fonts/special-gothic-expanded-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script>
+/* Live 3D only where it will work and is wanted. Everyone else gets drawn stills. */
+(function (d, w) {
+  var q = w.location.search, still = /[?&]still\b/.test(q) || (w.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) || (navigator.connection && navigator.connection.saveData);
+  if (!still) { try { var c = d.createElement('canvas'), g = c.getContext('webgl2'); still = !g; if (g) { var x = g.getExtension('WEBGL_lose_context'); x && x.loseContext(); } } catch (e) { still = true; } }
+  d.documentElement.className = still ? 'js still' : 'js live';
+})(document, window);
+</script>
+</head>
+<body>
+<a class="skip" href="#services">Skip the roof build</a>
+
+<header class="top">
+  <a class="mark" href="#top" aria-label="Headlap, back to top">Headlap</a>
+  <nav class="top__act" aria-label="Main">
+    <a class="top__link" href="#services">Services</a><a class="top__link" href="#leak">Find a leak</a><a class="top__link" href="#jobs">Projects</a><a class="top__link" href="#area">Area</a>
+    <a class="btn btn--plain" href="tel:01614960390">0161 496 0390</a>
+    <a class="btn btn--go" href="#quote">Get a quote</a>
+  </nav>
+</header>
+
+<main>
+<section class="roof" id="top" aria-label="How a slate roof goes together">
+  <div class="roof__scene" aria-hidden="true">
+    <picture>
+      <source media="(max-aspect-ratio: 21/20)" srcset="img/roof-hero-tall.webp" width="900" height="1700">
+      <img class="roof__poster" src="img/roof-hero.webp" width="1920" height="1080" alt="" fetchpriority="high">
+    </picture>
+    <canvas id="roof3d"></canvas>
+  </div>
+
+  <div class="roof__flow">
+    <div class="hero">
+      <p class="mast" aria-hidden="true"><span>Headlap</span></p>
+      <div class="hero__copy">
+        <h1>We put roofs on&nbsp;Greater Manchester.</h1>
+        <span class="chalk chalk--hero" aria-hidden="true"></span>
+        <p class="hero__what">Slate and tile, flat roofs, leadwork, chimneys and loft conversions, from a family firm in Manchester.</p>
+        <p class="hero__act">
+          <a class="btn btn--go btn--big" href="#quote">Get a quote</a>
+          <a class="btn btn--plain btn--big" href="tel:01614960390">Call 0161 496 0390</a>
+        </p>
+        <p class="legal">Concept website. This company is fictional. Designed and built by Artem, <a href="mailto:lookstema@gmail.com">lookstema@gmail.com</a></p>
+      </div>
+      <p class="hero__cue"><a href="#rafters">Scroll to take this roof apart</a></p>
+    </div>
+
+    <div class="track">
+      <span class="stop" id="rafters" style="--i:0"></span><span class="stop" id="membrane" style="--i:1"></span><span class="stop" id="battens" style="--i:2"></span><span class="stop" id="slates" style="--i:3"></span><span class="stop" id="flashing" style="--i:4"></span><span class="stop" id="ridge" style="--i:5"></span>
+      <ol class="laps">
+        <li class="lap">
+          <img class="lap__still" src="img/roof-1-rafters.webp" width="1600" height="1000" loading="lazy" alt="The house with its roof stripped, new rafters rising to a ridge board between two brick gables, scaffold at the eaves.">
+          <div class="lap__plate"><h2><a href="#rafters">Rafters</a></h2>
+          <div class="lap__body"><div><p>They carry the slates, the wind and the snow down to your walls.</p><p class="skimp"><b>Skimp on them:</b> the ridge sags, and every layer above goes with it.</p></div></div></div>
+        </li>
+        <li class="lap">
+          <img class="lap__still" src="img/roof-2-membrane.webp" width="1600" height="1000" loading="lazy" alt="Grey breathable membrane being rolled out across the rafters in lapped strips, starting at the eaves.">
+          <div class="lap__plate"><h2><a href="#membrane">Breathable membrane</a></h2>
+          <div class="lap__body"><div><p>Stops the rain that gets past the slates, and lets damp air out of the loft.</p><p class="skimp"><b>Skimp on it:</b> wind-driven rain ends up in your loft insulation.</p></div></div></div>
+        </li>
+        <li class="lap">
+          <img class="lap__still" src="img/roof-3-battens.webp" width="1600" height="1000" loading="lazy" alt="Timber battens being nailed over the membrane along blue chalk lines struck at even spacing.">
+          <div class="lap__plate"><h2><a href="#battens">Battens</a></h2>
+          <div class="lap__body"><div><p>Graded 25&nbsp;by&nbsp;50&nbsp;mm timber, nailed to every rafter along a blue chalk line. The slates are fixed to these.</p><p class="skimp"><b>Skimp on them:</b> cheap battens split at the nails, and the slates let go.</p></div></div></div>
+        </li>
+        <li class="lap">
+          <img class="lap__still" src="img/roof-4-slates.webp" width="1600" height="1000" loading="lazy" alt="Slates being laid in staggered courses from the eaves up, covering the battens.">
+          <div class="lap__plate"><h2><a href="#slates">Slates</a></h2>
+          <div class="lap__body"><div><p>Laid from the eaves up, joints staggered. Each slate also laps the one two courses below. That is the headlap, and it’s our name.</p><p class="skimp"><b>Skimp on it:</b> rain creeps back up under the slates.</p></div></div></div>
+        </li>
+        <li class="lap">
+          <img class="lap__still" src="img/roof-5-flashing.webp" width="1600" height="1000" loading="lazy" alt="Lead step flashing fixed into the brick joints of the chimney, with a lead back gutter behind it.">
+          <div class="lap__plate"><h2><a href="#flashing">Lead flashing</a></h2>
+          <div class="lap__body"><div><p>Soakers went in with the slates. Now step flashing is wedged into the brick joints, and a back gutter turns water round the stack.</p><p class="skimp"><b>Skimp on it:</b> mortar cracks away from the brick, and the chimney breast gets damp.</p></div></div></div>
+        </li>
+        <li class="lap">
+          <img class="lap__still" src="img/roof-6-ridge.webp" width="1600" height="1000" loading="lazy" alt="Blue clay ridge tiles being set along the top of the finished slates.">
+          <div class="lap__plate"><h2><a href="#ridge">Ridge tiles</a></h2>
+          <div class="lap__body"><div><p>They cap the gap where the two slopes meet. Bedded in mortar, then screwed down as well.</p><p class="skimp"><b>Skimp on them:</b> mortar alone works loose, and a winter gale does the rest.</p></div></div></div>
+        </li>
+      </ol>
+    </div>
+
+    <div class="wet">
+      <img class="lap__still" src="img/roof-7-rain.webp" width="1600" height="1000" loading="lazy" alt="Heavy rain on the finished roof, water running down the slates into the gutter.">
+      <div class="wet__copy">
+        <h2>Now let it rain.</h2>
+        <span class="chalk chalk--light" aria-hidden="true"></span>
+        <p>Off the slates, round the chimney, into the gutter, down the drain. Not through your ceiling.</p>
+        <p class="hero__act">
+          <a class="btn btn--go btn--big" href="#quote">Get a quote</a>
+          <a class="btn btn--plain btn--big" href="tel:01614960390">Call 0161 496 0390</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="serv" id="services" aria-labelledby="serv-h">
+  <h2 id="serv-h" class="serv__h">What we do, and what goes into it.</h2>
+  <div class="sched">
+    <div class="row open">
+      <h3><button class="row__b" type="button" aria-expanded="true" aria-controls="s-slate"><span class="row__t">Slate roofs</span><span class="row__pic" aria-hidden="true"><img src="img/mat-slate.webp" width="1200" height="900" loading="lazy" alt=""></span></button></h3>
+      <div class="row__d" id="s-slate"><div class="row__in">
+        <img class="row__img" src="img/mat-slate.webp" width="1200" height="900" loading="lazy" alt="Close view of blue-grey slates laid in staggered courses.">
+        <div class="row__txt"><p class="row__sub">Natural slate, relaid or brand new.</p><dl><div><dt>Slate</dt><dd>Welsh or Spanish, sorted by thickness before it goes up</dd></div><div><dt>Nails</dt><dd>Copper or aluminium, two to a slate</dd></div><div><dt>Good for</dt><dd>Victorian and Edwardian terraces, conservation areas</dd></div></dl><a class="btn btn--go" href="#quote" data-need="Slate roofs">Ask about slate roofs</a></div>
+      </div></div>
+    </div>
+    <div class="row">
+      <h3><button class="row__b" type="button" aria-expanded="false" aria-controls="s-tile"><span class="row__t">Tile roofs</span><span class="row__pic" aria-hidden="true"><img src="img/mat-tile.webp" width="1200" height="900" loading="lazy" alt=""></span></button></h3>
+      <div class="row__d" id="s-tile"><div class="row__in">
+        <img class="row__img" src="img/mat-tile.webp" width="1200" height="900" loading="lazy" alt="Close view of red clay plain tiles.">
+        <div class="row__txt"><p class="row__sub">Clay or concrete, plain or interlocking.</p><dl><div><dt>Tiles</dt><dd>Matched to what is on the street already</dd></div><div><dt>Fixing</dt><dd>Nailed and clipped to suit how exposed the house is</dd></div><div><dt>Good for</dt><dd>1930s semis, bungalows and newer estates</dd></div></dl><a class="btn btn--go" href="#quote" data-need="Tile roofs">Ask about tile roofs</a></div>
+      </div></div>
+    </div>
+    <div class="row">
+      <h3><button class="row__b" type="button" aria-expanded="false" aria-controls="s-flat"><span class="row__t">Flat roofs</span><span class="row__pic" aria-hidden="true"><img src="img/mat-flat.webp" width="1200" height="900" loading="lazy" alt=""></span></button></h3>
+      <div class="row__d" id="s-flat"><div class="row__in">
+        <img class="row__img" src="img/mat-flat.webp" width="1200" height="900" loading="lazy" alt="New flat roof on an extension, meeting a brick wall under a lead flashing.">
+        <div class="row__txt"><p class="row__sub">For extensions, dormers, garages and bays.</p><dl><div><dt>Covering</dt><dd>Reinforced felt, rubber (EPDM) or fibreglass (GRP)</dd></div><div><dt>Falls</dt><dd>Laid to drain, so water doesn’t sit on it</dd></div><div><dt>Edges</dt><dd>Upstands under a lead cover flashing</dd></div></dl><a class="btn btn--go" href="#quote" data-need="Flat roofs">Ask about flat roofs</a></div>
+      </div></div>
+    </div>
+    <div class="row">
+      <h3><button class="row__b" type="button" aria-expanded="false" aria-controls="s-lead"><span class="row__t">Leadwork</span><span class="row__pic" aria-hidden="true"><img src="img/mat-lead.webp" width="1200" height="900" loading="lazy" alt=""></span></button></h3>
+      <div class="row__d" id="s-lead"><div class="row__in">
+        <img class="row__img" src="img/mat-lead.webp" width="1200" height="900" loading="lazy" alt="Lead apron and step flashing at the foot of a brick chimney.">
+        <div class="row__txt"><p class="row__sub">Flashings, valleys, bays and soakers.</p><dl><div><dt>Weight</dt><dd>Code 4 or 5 for flashings, code 3 for soakers</dd></div><div><dt>Lengths</dt><dd>No longer than 1.5 m, so the lead can move</dd></div><div><dt>Finish</dt><dd>Patination oil, so it doesn’t streak the brick</dd></div></dl><a class="btn btn--go" href="#quote" data-need="Leadwork">Ask about leadwork</a></div>
+      </div></div>
+    </div>
+    <div class="row">
+      <h3><button class="row__b" type="button" aria-expanded="false" aria-controls="s-chimney"><span class="row__t">Chimneys</span><span class="row__pic" aria-hidden="true"><img src="img/mat-chimney.webp" width="1200" height="900" loading="lazy" alt=""></span></button></h3>
+      <div class="row__d" id="s-chimney"><div class="row__in">
+        <img class="row__img" src="img/mat-chimney.webp" width="1200" height="900" loading="lazy" alt="Brick chimney with two clay pots against a grey sky.">
+        <div class="row__txt"><p class="row__sub">Repointed, rebuilt or taken down.</p><dl><div><dt>Head</dt><dd>New flaunching and pots, cowls where they help</dd></div><div><dt>Brickwork</dt><dd>Raked out and repointed, or rebuilt from the roofline</dd></div><div><dt>Old flues</dt><dd>Capped and vented, so they stay dry</dd></div></dl><a class="btn btn--go" href="#quote" data-need="Chimneys">Ask about chimneys</a></div>
+      </div></div>
+    </div>
+    <div class="row">
+      <h3><button class="row__b" type="button" aria-expanded="false" aria-controls="s-loft"><span class="row__t">Loft conversions</span><span class="row__pic" aria-hidden="true"><img src="img/mat-loft.webp" width="1200" height="900" loading="lazy" alt=""></span></button></h3>
+      <div class="row__d" id="s-loft"><div class="row__in">
+        <img class="row__img" src="img/mat-loft.webp" width="1200" height="900" loading="lazy" alt="Inside an open loft: rafters, purlin, boarded floor and brick chimney.">
+        <div class="row__txt"><p class="row__sub">A proper room, not a boarded attic.</p><dl><div><dt>Structure</dt><dd>Engineer’s drawings, then steels and a new floor</dd></div><div><dt>Approvals</dt><dd>Building Regulations sign-off, and planning if it’s needed</dd></div><div><dt>Light</dt><dd>Roof windows or a dormer</dd></div></dl><a class="btn btn--go" href="#quote" data-need="Loft conversions">Ask about loft conversions</a></div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<section class="leak" id="leak" aria-labelledby="leak-h">
+  <h2 id="leak-h" class="leak__h">Where is it leaking?</h2>
+  <div class="leak__stage" id="leak-stage">
+    <div class="leak__cam">
+      <img src="img/cutaway.webp" width="1870" height="1700" loading="lazy" alt="Cutaway of a brick terrace seen from the back. One end is sliced open to show the loft, bedroom and kitchen. On top: a slate roof with a chimney and roof window, a valley where a second roof joins, and a flat-roofed extension.">
+      <svg class="leak__water" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline data-k="chimney" points="51.08,28.86 50.91,33.6 50.9,42.83 50.89,52.56"/><polyline data-k="valley" points="66.3,34.2 66.66,40.67 64.29,41.39 64.15,48.13"/><polyline data-k="ridge" points="32.51,20.67 37.4,30.67 37.62,43.41 37.77,51.92"/><polyline data-k="flat" points="62.75,64.39 62.69,67.39 65.85,68.91 65.63,78.68"/><polyline data-k="window" points="44.46,38.06 45.49,42.33 45.52,47.93 45.58,56.95"/></svg>
+      <button class="spot" type="button" data-k="chimney" style="left:51.08%;top:28.86%" aria-pressed="false" aria-controls="leak-out"><span class="spot__m" aria-hidden="true"></span><span class="spot__l">Chimney</span></button>
+      <button class="spot" type="button" data-k="valley" style="left:66.3%;top:34.2%" aria-pressed="false" aria-controls="leak-out"><span class="spot__m" aria-hidden="true"></span><span class="spot__l">Valley</span></button>
+      <button class="spot" type="button" data-k="ridge" style="left:32.51%;top:20.67%" aria-pressed="false" aria-controls="leak-out"><span class="spot__m" aria-hidden="true"></span><span class="spot__l">Ridge</span></button>
+      <button class="spot" type="button" data-k="flat" style="left:62.75%;top:64.39%" aria-pressed="false" aria-controls="leak-out"><span class="spot__m" aria-hidden="true"></span><span class="spot__l">Flat roof</span></button>
+      <button class="spot" type="button" data-k="window" style="left:44.46%;top:38.06%" aria-pressed="false" aria-controls="leak-out"><span class="spot__m" aria-hidden="true"></span><span class="spot__l">Roof window</span></button>
+    </div>
+  </div>
+  <div class="leak__side">
+    <p class="leak__hint">Tap the spot on the house. We’ll tell you what it could be and what we’d check.</p>
+    <div class="leak__tabs" role="group" aria-label="Pick the spot"><button type="button" data-k="chimney" aria-pressed="false">Round the chimney</button><button type="button" data-k="valley" aria-pressed="false">In the valley</button><button type="button" data-k="ridge" aria-pressed="false">Along the ridge</button><button type="button" data-k="flat" aria-pressed="false">On the flat roof</button><button type="button" data-k="window" aria-pressed="false">Round the roof window</button></div>
+    <div class="leak__out" id="leak-out" aria-live="polite">
+      <button class="leak__back" type="button" hidden>All five spots</button>
+      <div class="leak__card" data-k="chimney" hidden><h3>Round the chimney</h3><dl><div><dt>Could be</dt><dd>Lead that has split or lifted where the stack meets the roof. Often it’s mortar that was used instead of lead.</dd></div><div><dt>Where you’d see it</dt><dd>Usually shows as damp on the chimney breast, a floor or two down.</dd></div><div><dt>What we’d check</dt><dd>The step flashing, soakers and back gutter. Then the pointing and the flaunching round the pots.</dd></div></dl><a class="btn btn--go btn--big" href="#quote" data-need="Leak round the chimney">Ask us to look at it</a></div>
+      <div class="leak__card" data-k="valley" hidden><h3>In the valley</h3><dl><div><dt>Could be</dt><dd>Lead that has cracked with age, or leaves and moss pushing water sideways under the slates.</dd></div><div><dt>Where you’d see it</dt><dd>Usually shows in the corner where the two roofs meet.</dd></div><div><dt>What we’d check</dt><dd>The lead lining and its laps, the cut slates each side, and whatever is blocking it.</dd></div></dl><a class="btn btn--go btn--big" href="#quote" data-need="Leak in the valley, where two roofs meet">Ask us to look at it</a></div>
+      <div class="leak__card" data-k="ridge" hidden><h3>Along the ridge</h3><dl><div><dt>Could be</dt><dd>Mortar that has cracked, or a ridge tile that shifted in the wind.</dd></div><div><dt>Where you’d see it</dt><dd>Often drips on to the loft floor and travels before you see it.</dd></div><div><dt>What we’d check</dt><dd>Every joint along the top, how the tiles are fixed, and the course of slates underneath.</dd></div></dl><a class="btn btn--go btn--big" href="#quote" data-need="Leak along the ridge">Ask us to look at it</a></div>
+      <div class="leak__card" data-k="flat" hidden><h3>On the flat roof</h3><dl><div><dt>Could be</dt><dd>A split lap or blister, or water standing where the deck has dipped.</dd></div><div><dt>Where you’d see it</dt><dd>Usually shows as a brown ring on the ceiling, not always under the hole.</dd></div><div><dt>What we’d check</dt><dd>The laps, upstands, falls and outlet. And whether the deck underneath is still sound.</dd></div></dl><a class="btn btn--go btn--big" href="#quote" data-need="Leak on a flat roof">Ask us to look at it</a></div>
+      <div class="leak__card" data-k="window" hidden><h3>Round the roof window</h3><dl><div><dt>Could be</dt><dd>Leaves packed into the flashing, or a flashing kit that was never fitted right. Sometimes it’s condensation, not rain.</dd></div><div><dt>Where you’d see it</dt><dd>Usually shows in the bottom corners of the opening.</dd></div><div><dt>What we’d check</dt><dd>The flashing, the membrane collar and the glass seals. We rule out condensation first.</dd></div></dl><a class="btn btn--go btn--big" href="#quote" data-need="Leak round a roof window">Ask us to look at it</a></div>
+      <p class="leak__note">This is a starting point, not a diagnosis. Water travels, so the drip is rarely under the hole. We only know once we’ve been up there.</p>
+    </div>
+  </div>
+</section>
+
+<section class="jobs" id="jobs" aria-labelledby="jobs-h">
+  <div class="jobs__top"><h2 id="jobs-h">Pull the line. See the job.</h2><p>These three jobs are made up for the demo, like the company. On a real site they’re your photos.</p></div>
+  <article class="job job--a">
+    <h3 class="job__place">Chorlton</h3>
+    <div class="ba" style="--p:50%"><img src="img/job-chorlton-after.webp" width="1800" height="1125" loading="lazy" alt="After: the same roof newly slated."><div class="ba__b" aria-hidden="true"><img src="img/job-chorlton-before.webp" width="1800" height="1125" loading="lazy" alt=""></div><span class="ba__tag ba__tag--b" aria-hidden="true">Before</span><span class="ba__tag ba__tag--a" aria-hidden="true">After</span><input type="range" min="0" max="100" value="50" aria-label="Chorlton re-roof: slide between before and after. Before: mossy roof with slipped and missing slates."><i class="ba__line" aria-hidden="true"><b></b></i></div>
+    <div class="job__txt"><p class="job__kind">Slate re-roof on a Victorian end terrace</p><dl><div><dt>The problem</dt><dd>The slates had life in them but the nails didn’t. They were slipping a few at a time, every windy night.</dd></div><div><dt>What we did</dt><dd>Stripped to the rafters. New membrane, battens, slates and ridge, with lead round the chimney.</dd></div></dl></div>
+    <p class="job__days"><b>9</b> working days</p>
+  </article>
+  <article class="job job--b">
+    <h3 class="job__place">Stockport</h3>
+    <div class="ba" style="--p:50%"><img src="img/job-stockport-after.webp" width="1200" height="1500" loading="lazy" alt="After: chimney with new lead flashing and clean flaunching."><div class="ba__b" aria-hidden="true"><img src="img/job-stockport-before.webp" width="1200" height="1500" loading="lazy" alt=""></div><span class="ba__tag ba__tag--b" aria-hidden="true">Before</span><span class="ba__tag ba__tag--a" aria-hidden="true">After</span><input type="range" min="0" max="100" value="50" aria-label="Stockport chimney: slide between before and after. Before: chimney with cracked mortar at its base and a plant in the head."><i class="ba__line" aria-hidden="true"><b></b></i></div>
+    <div class="job__txt"><p class="job__kind">Chimney repair and new leadwork</p><dl><div><dt>The problem</dt><dd>Mortar where the lead should be, a bush growing out of the top, and damp in the back bedroom.</dd></div><div><dt>What we did</dt><dd>Cut out the mortar. New soakers, step flashing and back gutter, brickwork repointed, new flaunching.</dd></div></dl></div>
+    <p class="job__days"><b>4</b> working days</p>
+  </article>
+  <article class="job job--c">
+    <h3 class="job__place">Sale</h3>
+    <div class="ba" style="--p:50%"><img src="img/job-sale-after.webp" width="1600" height="1200" loading="lazy" alt="After: smooth new flat roof with lead flashing."><div class="ba__b" aria-hidden="true"><img src="img/job-sale-before.webp" width="1600" height="1200" loading="lazy" alt=""></div><span class="ba__tag ba__tag--b" aria-hidden="true">Before</span><span class="ba__tag ba__tag--a" aria-hidden="true">After</span><input type="range" min="0" max="100" value="50" aria-label="Sale flat roof: slide between before and after. Before: patched felt roof holding a large puddle."><i class="ba__line" aria-hidden="true"><b></b></i></div>
+    <div class="job__txt"><p class="job__kind">New flat roof on a kitchen extension</p><dl><div><dt>The problem</dt><dd>Twenty years of felt patches, and a puddle that never dried out.</dd></div><div><dt>What we did</dt><dd>New deck laid to a fall, insulation, reinforced felt, and a lead cover flashing into the brickwork.</dd></div></dl></div>
+    <p class="job__days"><b>3</b> working days</p>
+  </article>
+</section>
+
+<section class="how" id="how" aria-labelledby="how-h">
+  <h2 id="how-h">From first look to guarantee.</h2>
+  <ol class="steps">
+    <li><h3>Inspection</h3><p>We go up and look, and into the loft as well. You get photos of what we find.</p></li>
+    <li><h3>Written quote</h3><p>Every layer listed and priced, so you can hold it up against anyone else’s.</p></li>
+    <li><h3>Scaffold</h3><p>Up before anyone works on the roof. If it stands on the pavement, the licence gets sorted too.</p></li>
+    <li><h3>Roof</h3><p>Stripped and covered in sections, and sheeted up every night.</p></li>
+    <li><h3>Clear-up</h3><p>Skip gone, gutters emptied, and a magnet over the drive for stray nails.</p></li>
+    <li><h3>Guarantee</h3><p>In writing, with the photos, to keep with the house papers.</p></li>
+  </ol>
+</section>
+
+<section class="area" id="area" aria-labelledby="area-h">
+  <h2 id="area-h">Do you cover my street?</h2>
+  <p class="area__p">If it’s in one of these ten boroughs, yes. North is up. Pick yours.</p>
+  <div class="map" role="group" aria-label="Boroughs of Greater Manchester">
+    <div class="map__c"><button type="button" class="slate" aria-pressed="false" data-t="Farnworth, Horwich, Westhoughton">Bolton</button><button type="button" class="slate" aria-pressed="false" data-t="Prestwich, Radcliffe, Ramsbottom, Whitefield">Bury</button><button type="button" class="slate" aria-pressed="false" data-t="Heywood, Littleborough, Middleton, Milnrow">Rochdale</button></div>
+    <div class="map__c"><button type="button" class="slate" aria-pressed="false" data-t="Ashton-in-Makerfield, Atherton, Leigh, Tyldesley">Wigan</button><button type="button" class="slate" aria-pressed="false" data-t="Eccles, Irlam, Swinton, Worsley">Salford</button><button type="button" class="slate" aria-pressed="true" data-t="Chorlton, Didsbury, Levenshulme, Wythenshawe">Manchester</button><button type="button" class="slate" aria-pressed="false" data-t="Chadderton, Failsworth, Royton, Saddleworth">Oldham</button></div>
+    <div class="map__c"><button type="button" class="slate" aria-pressed="false" data-t="Altrincham, Sale, Stretford, Urmston">Trafford</button><button type="button" class="slate" aria-pressed="false" data-t="Bramhall, Cheadle, Hazel Grove, Marple">Stockport</button><button type="button" class="slate" aria-pressed="false" data-t="Ashton-under-Lyne, Denton, Hyde, Stalybridge">Tameside</button></div>
+  </div>
+  <div class="area__out"><p aria-live="polite"><b>Manchester? Yes.</b> <span>Chorlton, Didsbury, Levenshulme, Wythenshawe</span> and everywhere between.</p><a class="btn btn--go btn--big" href="#quote" data-need="Roof in Manchester" id="area-go">Ask about a roof in Manchester</a></div>
+</section>
+
+<section class="words" aria-labelledby="words-h">
+  <div class="blank">
+  <h2 id="words-h">Your customers’ words go here.</h2>
+  <p>Headlap is fictional, so it has no reviews and we haven’t invented any. On your site this space holds real ones, with the name, the street and the job.</p>
+  </div>
+</section>
+
+<section class="quote" id="quote" aria-labelledby="quote-h">
+  <div class="quote__top"><h2 id="quote-h" tabindex="-1">Tell us about the roof.</h2>
+  <p>Prefer to talk? <a href="tel:01614960390">0161 496 0390</a><br>Or email <a href="mailto:office@example.com">office@example.com</a></p></div>
+  <form class="form" id="form" novalidate>
+    <p class="form__sum" id="f-sum" role="alert" hidden></p>
+    <div class="f"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name"><p class="f__e" id="e-name"></p></div>
+    <div class="f"><label for="f-tel">Phone</label><input id="f-tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="e-tel"><p class="f__e" id="e-tel"></p></div>
+    <div class="f"><label for="f-post">Postcode</label><input id="f-post" name="postcode" type="text" autocomplete="postal-code" autocapitalize="characters" spellcheck="false" required aria-describedby="e-post"><p class="f__e" id="e-post"></p></div>
+    <div class="f f--wide"><label for="f-what">What’s happened?</label><textarea id="f-what" name="what" rows="3" required aria-describedby="e-what"></textarea><p class="f__e" id="e-what"></p></div>
+    <div class="f f--wide f--pic"><label for="f-pic">Photos, if you have any</label><input id="f-pic" name="photos" type="file" accept="image/*" multiple aria-describedby="e-pic"><p class="f__e" id="e-pic"></p><ul class="pics" id="pics" aria-label="Chosen photos"></ul></div>
+    <div class="form__end"><button class="send" type="submit">Send quote request</button><p>This is a demo. Nothing you type or attach leaves your browser.</p></div>
+  </form>
+  <div class="sent" id="sent" hidden>
+    <div><h3 tabindex="-1" id="sent-h">Sent. Well, nearly.</h3><p id="sent-p"></p><p>This is a demo, so it went nowhere and nothing was saved.</p><button class="btn btn--plain btn--big" type="button" id="again">Send another</button></div>
+    <div class="tick"><p class="tick__h">What the roofer would get, on his phone, a second later:</p><div class="tick__b"><p class="tick__t" id="tk-what"></p><p id="tk-who"></p><p class="tick__a"><span id="tk-tel"></span></p><ul class="pics" id="tk-pics" aria-label="Photos sent"></ul></div></div>
+  </div>
+</section>
+</main>
+
+<footer class="foot" id="contact">
+  <span class="chalk chalk--light chalk--full" aria-hidden="true"></span>
+  <p class="foot__name" aria-hidden="true">Headlap</p>
+  <div class="foot__row">
+    <p class="foot__line"><a href="tel:01614960390">0161 496 0390</a><br><a href="mailto:office@example.com">office@example.com</a></p>
+    <p class="foot__nav"><a href="#services">Services</a> <a href="#leak">Find a leak</a> <a href="#jobs">Projects</a> <a href="#how">How it works</a> <a href="#area">Area</a></p>
+    <p class="legal">Concept website. This company is fictional. Designed and built by Artem, <a href="mailto:lookstema@gmail.com">lookstema@gmail.com</a></p>
+  </div>
+</footer>
+
+<nav class="bar" aria-label="Call or get a quote">
+  <a href="tel:01614960390">Call</a>
+  <a class="bar__go" href="#quote">Get a quote</a>
+</nav>
+<script src="js/main.js" defer></script>
+</body>
+</html>
